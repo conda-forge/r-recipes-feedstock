@@ -3,7 +3,7 @@
 
 package:
   name: r-recipes
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6bf58bf3a144617e404c024f8723b090e39fb3f4541c0bbfb9381dc7bba22205
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
